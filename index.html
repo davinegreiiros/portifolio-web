@@ -120,7 +120,7 @@
           <span class="now-led"><span class="dot"></span></span>
           <div>
             <div class="now-k">// <span data-pt="atualmente" data-en="currently">atualmente</span></div>
-            <div class="now-v" data-pt="Desenvolvedor Flutter · Unimed Fortaleza via Unitech" data-en="Flutter Developer · Unimed Fortaleza via Unitech">Desenvolvedor Flutter · Unimed Fortaleza via Unitech</div>
+            <div class="now-v" data-pt="Desenvolvedor Flutter · Makro" data-en="Flutter Developer · Makro">Desenvolvedor Flutter · Makro</div>
           </div>
         </div>
       </aside>
@@ -301,6 +301,39 @@
     <h2 class="sec-title split-words" data-split data-pt="Produtos que eu construí <span class='acc'>de ponta a ponta.</span>" data-en="Products I built <span class='acc'>end to end.</span>">Produtos que eu construí <span class="acc">de ponta a ponta.</span></h2>
     <p class="sec-intro reveal" data-d="1" data-pt="Os mais recentes são produtos reais, em uso, com app e backend escritos por mim. Os repositórios privados eu apresento em entrevista." data-en="The latest ones are real products in use, with app and backend written by me. Private repos I walk through in interviews." style="margin-bottom:40px">Os mais recentes são produtos reais, em uso, com app e backend escritos por mim. Os repositórios privados eu apresento em entrevista.</p>
 
+    <!-- case: Makro Vista (trabalho atual) -->
+    <article class="case case-wide reveal" data-cursor="case">
+      <div class="case-info">
+        <div class="proj-top">
+          <span class="proj-type" data-pt="Trabalho atual · App Flutter" data-en="Current job · Flutter app">Trabalho atual · App Flutter</span>
+          <span class="proj-lock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span data-pt="código da empresa" data-en="company code">código da empresa</span></span>
+        </div>
+        <h3>Makro Vista</h3>
+        <p class="case-lead" data-pt="O app de campo da Makro. Num login só, cada pessoa entra nos módulos que o perfil libera: Manutenção (solicitações, ordens de serviço e checklists, com suporte offline), Segurança (relatos com fotos e ISP) e uma visão por nível para a liderança." data-en="Makro's field app. With a single login, each person gets the modules their profile allows: Maintenance (service requests, work orders and checklists, with offline support), Safety (photo reports and ISP) and a per-level view for leadership.">O app de campo da Makro. Num login só, cada pessoa entra nos módulos que o perfil libera: Manutenção (solicitações, ordens de serviço e checklists, com suporte offline), Segurança (relatos com fotos e ISP) e uma visão por nível para a liderança.</p>
+
+        <div class="case-cols">
+          <div>
+            <div class="case-k">// app · Flutter</div>
+            <ul class="tl-list">
+              <li data-pt="Substitui o app antigo em React Native. Clean Architecture com domínio em Dart puro, Cubit/Bloc, get_it e go_router; testes que falham se alguém quebrar as camadas." data-en="Replaces the old React Native app. Clean Architecture with a pure-Dart domain, Cubit/Bloc, get_it and go_router; tests fail if anyone breaks the layers.">Substitui o app antigo em React Native. Clean Architecture com domínio em Dart puro, Cubit/Bloc, get_it e go_router; testes que falham se alguém quebrar as camadas.</li>
+              <li data-pt="Offline de verdade: sqflite, fila de envio e rascunho de checklist no aparelho e no servidor, com aviso de conflito entre aparelhos." data-en="Real offline support: sqflite, a send queue and checklist drafts on device and server, with conflict warnings across devices.">Offline de verdade: sqflite, fila de envio e rascunho de checklist no aparelho e no servidor, com aviso de conflito entre aparelhos.</li>
+              <li data-pt="Telas, abas e botões montados pelo contrato de acesso do login: o app segue as permissões do perfil, nunca o id dele." data-en="Screens, tabs and buttons are built from the login's access contract: the app follows the profile's permissions, never its id.">Telas, abas e botões montados pelo contrato de acesso do login: o app segue as permissões do perfil, nunca o id dele.</li>
+            </ul>
+          </div>
+          <div>
+            <div class="case-k">// plataforma</div>
+            <ul class="tl-list">
+              <li data-pt="<code>makro_packages</code>: monorepo de pacotes Flutter internos, versionados por tag. O primeiro é o cliente HTTP com headers padrão, timeout, logs mascarados e exceções tipadas." data-en="<code>makro_packages</code>: a monorepo of internal Flutter packages, versioned by tag. The first is the HTTP client with default headers, timeout, masked logs and typed exceptions."><code>makro_packages</code>: monorepo de pacotes Flutter internos, versionados por tag. O primeiro é o cliente HTTP com headers padrão, timeout, logs mascarados e exceções tipadas.</li>
+              <li data-pt="Leitura do odômetro por foto (OCR), fotos com localização nas etapas da O.S. e flavors dev, hmg e prod para Android e iOS." data-en="Odometer reading from a photo (OCR), geotagged photos in work-order steps and dev, hmg and prod flavors for Android and iOS.">Leitura do odômetro por foto (OCR), fotos com localização nas etapas da O.S. e flavors dev, hmg e prod para Android e iOS.</li>
+              <li data-pt="Revisão do contrato entre app e backend, com os ajustes de API documentados para o time." data-en="App × backend contract review, with API adjustments documented for the team.">Revisão do contrato entre app e backend, com os ajustes de API documentados para o time.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="proj-tech"><span class="chip hot">Flutter</span><span class="chip">Cubit / Bloc</span><span class="chip">Clean Arch</span><span class="chip">go_router</span><span class="chip">get_it</span><span class="chip">sqflite</span><span class="chip hot">Offline-first</span><span class="chip">OCR</span><span class="chip">REST</span><span class="chip hot">SDD</span></div>
+      </div>
+
+    </article>
+
     <!-- case study -->
     <article class="case reveal" data-cursor="case">
       <div class="case-info">
@@ -379,6 +412,23 @@
         <div class="proj-tech"><span class="chip">Flutter</span><span class="chip">Supabase</span><span class="chip">Postgres RLS</span><span class="chip">Edge Functions</span><span class="chip">Next.js</span><span class="chip">LGPD</span></div>
       </article>
 
+      <article class="proj proj-wide reveal" data-d="1">
+        <a class="proj-media" href="https://cha-lele-e-davi.netlify.app" target="_blank" rel="noopener" data-cursor="ver">
+          <img class="pm-desk" src="img/projetos/cha-casa-nova.webp" width="1280" height="590" loading="lazy" decoding="async" alt="Site do chá de casa nova: capa, foto do casal e título" />
+          <img class="pm-phone" src="img/projetos/cha-casa-nova-mobile.webp" width="390" height="760" loading="lazy" decoding="async" alt="O mesmo site no celular" />
+        </a>
+        <div class="proj-body">
+          <div class="proj-top">
+            <span class="proj-type" data-pt="Web · Projeto pessoal" data-en="Web · Personal project">Web · Projeto pessoal</span>
+            <a class="proj-ico" href="https://cha-lele-e-davi.netlify.app" target="_blank" rel="noopener" aria-label="Abrir o site"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg></a>
+          </div>
+          <h3 data-pt="Chá de casa nova" data-en="Housewarming shower">Chá de casa nova</h3>
+          <div class="proj-repo" data-pt="no ar · 14 presentes reservados · 11 recados" data-en="live · 14 gifts reserved · 11 messages">no ar · 14 presentes reservados · 11 recados</div>
+          <p data-pt="O site do nosso chá de panela: lista de presentes com reserva, Pix com QR Code e “copia e cola” gerados no próprio navegador (BR Code do Banco Central, com o valor do item), confirmação de presença, mural de recados e um painel dos noivos com senha. Depois do evento, a página virou um agradecimento aos convidados." data-en="Our housewarming shower site: a gift list with reservations, Pix QR Code and copy-paste code generated in the browser (Central Bank BR Code, with the item's value), RSVP, a message wall and a password-protected panel for the couple. After the event, the page became a thank-you note to the guests.">O site do nosso chá de panela: lista de presentes com reserva, Pix com QR Code e “copia e cola” gerados no próprio navegador (BR Code do Banco Central, com o valor do item), confirmação de presença, mural de recados e um painel dos noivos com senha. Depois do evento, a página virou um agradecimento aos convidados.</p>
+          <div class="proj-tech"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Pix BR Code</span><span class="chip">QR Code</span><span class="chip">Netlify</span></div>
+        </div>
+      </article>
+
       <article class="proj tilt reveal" data-d="1">
         <div class="proj-top">
           <span class="proj-type">Mobile · Flutter</span>
@@ -452,15 +502,31 @@
         <div class="tl-card">
           <div class="tl-top">
             <h3 class="tl-role" data-pt="Desenvolvedor Flutter" data-en="Flutter Developer">Desenvolvedor Flutter</h3>
-            <span class="tl-period" data-pt="Jul 2025 — Presente" data-en="Jul 2025 — Present">Jul 2025 — Presente</span>
+            <span class="tl-period" data-pt="Nov 2026 — Presente" data-en="Nov 2026 — Present">Nov 2026 — Presente</span>
+          </div>
+          <div class="tl-meta"><span class="co">Makro</span><span class="badge" data-pt="atual" data-en="current">atual</span></div>
+          <ul class="tl-list">
+            <li data-pt="Desenvolvo o Makro Vista, o app de campo da empresa em Flutter: manutenção (S.S., O.S. e checklists), segurança (relatos e ISP) e visão por nível para a liderança." data-en="I build Makro Vista, the company's Flutter field app: maintenance (service requests, work orders and checklists), safety (reports and ISP) and a per-level view for leadership.">Desenvolvo o Makro Vista, o app de campo da empresa em Flutter: manutenção (S.S., O.S. e checklists), segurança (relatos e ISP) e visão por nível para a liderança.</li>
+            <li data-pt="Conduzi a troca do app antigo em React Native por Flutter em Clean Architecture, com Cubit/Bloc, go_router e suporte offline com fila de envio." data-en="Led the move from the old React Native app to Flutter in Clean Architecture, with Cubit/Bloc, go_router and offline support with a send queue.">Conduzi a troca do app antigo em React Native por Flutter em Clean Architecture, com Cubit/Bloc, go_router e suporte offline com fila de envio.</li>
+            <li data-pt="Criei o <code>makro_packages</code>, monorepo de pacotes Flutter internos versionados por tag, começando pelo cliente HTTP padrão dos apps." data-en="Created <code>makro_packages</code>, a monorepo of internal Flutter packages versioned by tag, starting with the apps' standard HTTP client.">Criei o <code>makro_packages</code>, monorepo de pacotes Flutter internos versionados por tag, começando pelo cliente HTTP padrão dos apps.</li>
+            <li data-pt="Reviso o contrato entre app e backend e documento os ajustes de API para o time." data-en="Review the contract between app and backend and document API adjustments for the team.">Reviso o contrato entre app e backend e documento os ajustes de API para o time.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-card">
+          <div class="tl-top">
+            <h3 class="tl-role" data-pt="Desenvolvedor Flutter" data-en="Flutter Developer">Desenvolvedor Flutter</h3>
+            <span class="tl-period" data-pt="Jul 2025 — Nov 2026" data-en="Jul 2025 — Nov 2026">Jul 2025 — Nov 2026</span>
           </div>
           <div class="tl-meta"><span class="co" data-pt="Unitech · alocado na Unimed Fortaleza" data-en="Unitech · allocated at Unimed Fortaleza">Unitech · alocado na Unimed Fortaleza</span><span>Fortaleza/CE</span></div>
           <ul class="tl-list">
-            <li data-pt="Desenvolvo e mantenho apps multiplataforma (Android, iOS, Web) em Flutter, priorizando performance e escalabilidade com Clean Architecture e BLoC/Cubit." data-en="Build and maintain cross-platform apps (Android, iOS, Web) in Flutter, prioritizing performance and scalability with Clean Architecture and BLoC/Cubit.">Desenvolvo e mantenho apps multiplataforma (Android, iOS, Web) em Flutter, priorizando performance e escalabilidade com Clean Architecture e BLoC/Cubit.</li>
-            <li data-pt="Desenvolvo pacotes reutilizáveis para uso interno e externo, reduzindo o tempo de entrega de novas funcionalidades." data-en="Build reusable packages for internal and external use, cutting delivery time for new features.">Desenvolvo pacotes reutilizáveis para uso interno e externo, reduzindo o tempo de entrega de novas funcionalidades.</li>
-            <li data-pt="Integro APIs REST e GraphQL com segurança, eficiência e integridade no tratamento de dados; uso MongoDB para dados não relacionais." data-en="Integrate REST and GraphQL APIs with secure, efficient and consistent data handling; use MongoDB for non-relational data.">Integro APIs REST e GraphQL com segurança, eficiência e integridade no tratamento de dados; uso MongoDB para dados não relacionais.</li>
-            <li data-pt="Escrevo testes unitários e de integração — minha base de QA deixa os testes mais eficazes e reduz bugs em produção." data-en="Write unit and integration tests — my QA background makes them more effective and reduces production bugs.">Escrevo testes unitários e de integração — minha base de QA deixa os testes mais eficazes e reduz bugs em produção.</li>
-            <li data-pt="Monitoro e depuro com Kibana (Elastic Stack); participo de Scrum com Jira e code reviews." data-en="Monitor and debug with Kibana (Elastic Stack); take part in Scrum with Jira and code reviews.">Monitoro e depuro com Kibana (Elastic Stack); participo de Scrum com Jira e code reviews.</li>
+            <li data-pt="Desenvolveu e manteve apps multiplataforma (Android, iOS, Web) em Flutter, priorizando performance e escalabilidade com Clean Architecture e BLoC/Cubit." data-en="Built and maintained cross-platform apps (Android, iOS, Web) in Flutter, prioritizing performance and scalability with Clean Architecture and BLoC/Cubit.">Desenvolveu e manteve apps multiplataforma (Android, iOS, Web) em Flutter, priorizando performance e escalabilidade com Clean Architecture e BLoC/Cubit.</li>
+            <li data-pt="Desenvolveu pacotes reutilizáveis para uso interno e externo, reduzindo o tempo de entrega de novas funcionalidades." data-en="Built reusable packages for internal and external use, cutting delivery time for new features.">Desenvolveu pacotes reutilizáveis para uso interno e externo, reduzindo o tempo de entrega de novas funcionalidades.</li>
+            <li data-pt="Integrou APIs REST e GraphQL com segurança, eficiência e integridade no tratamento de dados; usou MongoDB para dados não relacionais." data-en="Integrated REST and GraphQL APIs with secure, efficient and consistent data handling; used MongoDB for non-relational data.">Integrou APIs REST e GraphQL com segurança, eficiência e integridade no tratamento de dados; usou MongoDB para dados não relacionais.</li>
+            <li data-pt="Escreveu testes unitários e de integração — a base de QA deixou os testes mais eficazes e reduziu bugs em produção." data-en="Wrote unit and integration tests — a QA background made them more effective and reduced production bugs.">Escreveu testes unitários e de integração — a base de QA deixou os testes mais eficazes e reduziu bugs em produção.</li>
+            <li data-pt="Monitorou e depurou com Kibana (Elastic Stack); participou de Scrum com Jira e code reviews." data-en="Monitored and debugged with Kibana (Elastic Stack); took part in Scrum with Jira and code reviews.">Monitorou e depurou com Kibana (Elastic Stack); participou de Scrum com Jira e code reviews.</li>
           </ul>
         </div>
       </div>
